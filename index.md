@@ -35,3 +35,8 @@ Roofing guides from Circle G Roofing, a family-run roofing company serving Scott
 - [Questions Scottsdale Homeowners Ask About Their Roofs](questions-scottsdale-homeowners-ask-about-their-roofs.html)
 - [Roofing in the Foothills: Paradise Valley, Carefree and Cave Creek](roofing-in-the-foothills-paradise-valley-carefree-and-cave-c.html)
 - [Why Winter Is a Good Time for a Roof Check](why-winter-is-a-good-time-for-a-roof-check.html)
+- [Can You Walk on a Spray Foam Roof?](can-you-walk-on-a-spray-foam-roof.html)
+- [How Long Does a Silicone Roof Coating Last in Arizona?](how-long-does-a-silicone-roof-coating-last-in-arizona.html)
+- [Why Does a Flat Roof Bubble or Blister in the Summer?](why-does-a-flat-roof-bubble-or-blister-in-the-summer.html)
+- [Do Reflective Roof Coatings Really Lower Cooling Costs in Phoenix?](do-reflective-roof-coatings-really-lower-cooling-costs-in-ph.html)
+- [How Soon Should You Call a Roofer After a Monsoon Storm?](how-soon-should-you-call-a-roofer-after-a-monsoon-storm.html)
