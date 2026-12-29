@@ -45,3 +45,6 @@ Roofing guides from Circle G Roofing, a family-run roofing company serving Scott
 - [Can I Recoat My Foam Roof Myself? A Guide to the Checks a Crew Makes](can-i-recoat-my-foam-roof-myself-a-guide-to-the-checks-a-cre.html)
 - [Roof Leaking Around an AC Unit or Swamp Cooler in Arizona: Who Should Inspect It?](roof-leaking-around-an-ac-unit-or-swamp-cooler-in-arizona-wh.html)
 - [Can You Put Solar Panels on a Foam Roof? A Planning Checklist for Arizona Homes](can-you-put-solar-panels-on-a-foam-roof-a-planning-checklist.html)
+- [How Is Flat Roof Coating Cost per Square Foot Calculated in Arizona?](how-is-flat-roof-coating-cost-per-square-foot-calculated-in.html)
+- [How to Find a Leak in a Flat Roof When the Ceiling Stain Is in the Wrong Place](how-to-find-a-leak-in-a-flat-roof-when-the-ceiling-stain-is.html)
+- [How Do Contractors Assess Foam Roof Hail Damage Repair Needs?](how-do-contractors-assess-foam-roof-hail-damage-repair-needs.html)
