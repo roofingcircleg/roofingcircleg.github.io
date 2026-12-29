@@ -48,3 +48,5 @@ Roofing guides from Circle G Roofing, a family-run roofing company serving Scott
 - [How Is Flat Roof Coating Cost per Square Foot Calculated in Arizona?](how-is-flat-roof-coating-cost-per-square-foot-calculated-in.html)
 - [How to Find a Leak in a Flat Roof When the Ceiling Stain Is in the Wrong Place](how-to-find-a-leak-in-a-flat-roof-when-the-ceiling-stain-is.html)
 - [How Do Contractors Assess Foam Roof Hail Damage Repair Needs?](how-do-contractors-assess-foam-roof-hail-damage-repair-needs.html)
+- [Roof Leaking During a Monsoon? What to Do and What to Document](roof-leaking-during-a-monsoon-what-to-do-and-what-to-documen.html)
+- [Can You Pressure Wash a Tile Roof? A Guide to the Risks Below the Surface](can-you-pressure-wash-a-tile-roof-a-guide-to-the-risks-below.html)
