@@ -50,3 +50,7 @@ Roofing guides from Circle G Roofing, a family-run roofing company serving Scott
 - [How Do Contractors Assess Foam Roof Hail Damage Repair Needs?](how-do-contractors-assess-foam-roof-hail-damage-repair-needs.html)
 - [Roof Leaking During a Monsoon? What to Do and What to Document](roof-leaking-during-a-monsoon-what-to-do-and-what-to-documen.html)
 - [Can You Pressure Wash a Tile Roof? A Guide to the Risks Below the Surface](can-you-pressure-wash-a-tile-roof-a-guide-to-the-risks-below.html)
+
+- [How to Check for Signs Your Flat Roof Needs a New Coating](how-to-check-for-signs-your-flat-roof-needs-a-new-coating.html)
+- [What Causes Roof Leaks Around Vents? A Guide to Tracking the Source](what-causes-roof-leaks-around-vents-a-guide-to-tracking-the.html)
+- [How to Find a Roof Leak on a Tile Roof Using a Simple Inspection Checklist](how-to-find-a-roof-leak-on-a-tile-roof-using-a-simple-inspec.html)
