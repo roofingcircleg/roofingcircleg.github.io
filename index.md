@@ -54,3 +54,6 @@ Roofing guides from Circle G Roofing, a family-run roofing company serving Scott
 - [How to Check for Signs Your Flat Roof Needs a New Coating](how-to-check-for-signs-your-flat-roof-needs-a-new-coating.html)
 - [What Causes Roof Leaks Around Vents? A Guide to Tracking the Source](what-causes-roof-leaks-around-vents-a-guide-to-tracking-the.html)
 - [How to Find a Roof Leak on a Tile Roof Using a Simple Inspection Checklist](how-to-find-a-roof-leak-on-a-tile-roof-using-a-simple-inspec.html)
+
+- [Is Foam Roofing Good for Arizona Heat? A Practical Roof Evaluation Checklist](is-foam-roofing-good-for-arizona-heat-a-practical-roof-evalu.html)
+- [What to Do About Cracked Roof Tiles After a Monsoon: A Damage Checklist](what-to-do-about-cracked-roof-tiles-after-a-monsoon-a-damage.html)
